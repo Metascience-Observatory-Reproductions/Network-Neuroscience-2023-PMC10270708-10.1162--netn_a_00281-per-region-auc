@@ -1,0 +1,113 @@
+aal_order,table_row,table_group,Region,AUC (ABIDE),AUC (HCP)
+1,1,1,Precentral L,61.3853,61.6825
+2,2,1,Precentral R,62.3702,59.2540
+3,3,1,Frontal Sup L,62.5289,66.4390
+4,4,1,Frontal Sup R,63.5563,61.8391
+5,5,1,Frontal Sup Orb L,62.3141,57.3719
+6,6,1,Frontal Sup Orb R,61.8158,56.8206
+7,7,1,Frontal Mid L,55.3588,52.0223
+8,8,1,Frontal Mid R,64.8916,54.6586
+9,9,1,Frontal Mid Orb L,60.7079,69.0002
+10,10,1,Frontal Mid Orb R,55.9145,62.7402
+11,11,1,Frontal Inf Oper L,68.4869,66.1156
+12,12,1,Frontal Inf Oper R,54.8497,62.9362
+13,13,1,Frontal Inf Tri L,49.7012,67.5399
+14,14,1,Frontal Inf Tri R,67.1845,51.1269
+15,15,1,Frontal Inf Orb L,66.9521,71.2563
+16,16,1,Frontal Inf Orb R,62.9971,68.8155
+17,17,1,Rolandic Oper L,52.2169,54.1218
+18,18,1,Rolandic Oper R,53.4704,62.5641
+19,19,1,Supp Motor Area L,68.9621,63.2955
+20,20,1,Supp Motor Area R,62.6083,65.6001
+21,21,1,Olfactory L,54.0526,64.1142
+22,22,1,Olfactory R,53.8834,64.2294
+23,23,1,Frontal Sup Medial L,51.7562,64.4418
+24,24,1,Frontal Sup Medial R,60.1633,65.4372
+25,25,1,Frontal Med Orb L,61.9511,58.5390
+26,1,2,Frontal Med Orb R,67.0669,66.4749
+27,2,2,Rectus L,49.9171,52.4850
+28,3,2,Rectus R,60.3156,65.2167
+29,4,2,Insula L,61.2462,70.1088
+30,5,2,Insula R,60.3011,50.8079
+31,6,2,Cingulum Ant L,59.6575,65.0483
+32,7,2,Cingulum Ant R,60.2721,70.4412
+33,8,2,Cingulum Mid L,64.2744,66.5162
+34,9,2,Cingulum Mid R,65.8096,64.9429
+35,10,2,Cingulum Post L,58.4232,71.5387
+36,11,2,Cingulum Post R,64.0909,64.2791
+37,12,2,Hippocampus L,71.3240,71.3062
+38,13,2,Hippocampus R,68.1844,71.1403
+39,14,2,ParaHippocampal L,60.8891,61.8386
+40,15,2,ParaHippocampal R,70.6511,59.7008
+41,16,2,Amygdala L,68.1103,66.5109
+42,17,2,Amygdala R,67.1432,67.1472
+43,18,2,Calcarine L,58.1299,73.0792
+44,19,2,Calcarine R,62.0085,71.8029
+45,20,2,Cuneus L,62.4675,64.0841
+46,21,2,Cuneus R,54.4829,57.4190
+47,22,2,Lingual L,53.4307,67.7510
+48,23,2,Lingual R,63.5670,72.5274
+49,24,2,Occipital Sup L,51.6133,71.8550
+50,25,2,Occipital Sup R,50.1605,70.7150
+51,1,3,Occipital Mid L,45.4925,50.8802
+52,2,3,Occipital Mid R,60.4900,72.6534
+53,3,3,Occipital Inf L,45.0725,65.6983
+54,4,3,Occipital Inf R,61.6801,64.3149
+55,5,3,Fusiform L,61.6720,68.4547
+56,6,3,Fusiform R,47.2120,62.7055
+57,7,3,Postcentral L,56.9073,71.6207
+58,8,3,Postcentral R,68.1661,53.5060
+59,9,3,Parietal Sup L,62.1761,66.4284
+60,10,3,Parietal Sup R,57.0921,64.8248
+61,11,3,Parietal Inf L,60.6997,62.8342
+62,12,3,Parietal Inf R,56.7746,56.1155
+63,13,3,SupraMarginal L,57.0108,56.3376
+64,14,3,SupraMarginal R,68.3556,72.9054
+65,15,3,Angular L,67.9293,66.3002
+66,16,3,Angular R,64.1646,56.7625
+67,17,3,Precuneus L,63.4339,62.8657
+68,18,3,Precuneus R,62.6661,62.0263
+69,19,3,Paracentral Lobule L,63.4989,51.7043
+70,20,3,Paracentral Lobule R,52.1933,59.7211
+71,21,3,Caudate L,68.7325,70.1301
+72,22,3,Caudate R,66.1694,69.6664
+73,23,3,Putamen L,67.1363,52.9994
+74,24,3,Putamen R,49.1525,60.2994
+75,25,3,Pallidum L,45.1647,69.9517
+76,1,4,Pallidum R,67.1555,56.3180
+77,2,4,Thalamus L,69.3236,64.6870
+78,3,4,Thalamus R,61.9416,50.9183
+79,4,4,Heschl L,46.6705,67.0408
+80,5,4,Heschl R,62.6929,63.6705
+81,6,4,Temporal Sup L,67.0084,67.4978
+82,7,4,Temporal Sup R,70.5827,58.7943
+83,8,4,Temporal Pole Sup L,65.6032,62.2287
+84,9,4,Temporal Pole Sup R,50.0171,57.1032
+85,10,4,Temporal Mid L,65.3899,56.6493
+86,11,4,Temporal Mid R,67.3871,69.1232
+87,12,4,Temporal Pole Mid L,61.8301,64.6095
+88,13,4,Temporal Pole Mid R,58.7713,63.4639
+89,14,4,Temporal Inf L,64.9520,64.7669
+90,15,4,Temporal Inf R,58.0234,69.2289
+91,16,4,Cerebellum Crus1 L,65.9211,64.6525
+92,17,4,Cerebellum Crus1 R,68.2723,69.7713
+93,18,4,Cerebellum Crus2 L,63.0120,63.7231
+94,19,4,Cerebellum Crus2 R,70.3115,51.9105
+95,20,4,Cerebellum 3 L,62.8065,61.8579
+96,21,4,Cerebellum 3 R,64.0489,71.2432
+97,22,4,Cerebellum 4 5 L,69.7780,60.0770
+98,23,4,Cerebellum 4 5 R,72.4775,55.9199
+99,24,4,Cerebellum 6 L,53.0206,63.5372
+100,25,4,Cerebellum 6 R,53.8805,59.2227
+101,26,1,Cerebellum 7b L,68.9630,58.5754
+102,27,1,Cerebellum 7b R,69.2259,72.3711
+103,28,1,Cerebellum 8 L,58.6577,62.6040
+104,26,2,Cerebellum 8 R,74.1863,64.0556
+105,27,2,Cerebellum 9 L,58.8952,69.7336
+106,28,2,Cerebellum 9 R,54.8299,58.7732
+107,26,3,Cerebellum 10 L,52.2764,55.5045
+108,27,3,Cerebellum 10 R,57.8309,70.5708
+109,28,3,midline Vermis 1 2,63.9586,51.9010
+110,26,4,midline Vermis 3,52.0546,65.9616
+111,27,4,midline Vermis 4 5,57.7429,55.2035
+112,28,4,midline Vermis 6,71.3874,58.3281
