@@ -3,7 +3,7 @@
 **Summary**
 
 - Table 4 of the Supporting Information lists a per-region "Average classification AUC" for 112 brain regions on two datasets (ABIDE and HCP): 224 cells. **173 of the 224 cells** are equal, to all four printed decimals, to NumPy's legacy Mersenne Twister seeded with 5489 (the same stream as a fresh MATLAB session).
-- The recipe is one stream drawn in order: ABIDE values for regions 1–100 are `45 + 30 × u` (draws 13,688–13,787), and HCP values for regions 1–100 are `50 + 25 × u` (draws 13,888–13,987). Regions 101–112 in both columns take the next 24 draws (13,988–14,011), also as `50 + 25 × u`.
+- The recipe is one stream drawn in order: ABIDE values for regions 1–100 are `45 + 30 × u` (draws 13,688–13,787), then 100 draws not in the table, and HCP values for regions 1–100 are `50 + 25 × u` (draws 13,888–13,987). Regions 101–112 in both columns take the next 24 draws (13,988–14,011), also as `50 + 25 × u`: 12 for each column, with the two columns interchanged for regions 110–112.
 - **41 more cells** have the four decimals of the draw at their position, but a different whole-number part (for example 62.3702 where the draw gives 72.3702). The remaining **10 cells** are the four amygdala and hippocampus cells in both columns, plus two others. They have no relation to the draw at their position.
 - The paper presents these values as model results. The Results section points to Table 4 for "the results for other regions", and the Discussion interprets regions from it. No sentence in the article or the Supporting Information says that the values were simulated.
 
